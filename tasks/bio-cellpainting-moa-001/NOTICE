@@ -1,0 +1,6 @@
+Data Provenance and Attribution Notice
+
+The fluorescence microscopy images in this task are derived from the Broad Bioimage Benchmark Collection dataset BBBC021v1 (MCF-7 breast cancer cells treated with small-molecule compounds, stained for DNA/DAPI, F-actin, and beta-tubulin):
+- Source: https://bbbc.broadinstitute.org/BBBC021
+- Citation: Caie, P. D., Walls, R. E., Ingleston-Orme, A., Daya, S., Houslay, T., Eagle, R., Roberts, M. E., & Carragher, N. O. (2010). High-content phenotypic profiling of drug response signatures across distinct cancer cells. Molecular Cancer Therapeutics, 9(6), 1913–1926; Ljosa, V., Sokolnicki, K. L., & Carpenter, A. E. (2012). Annotated high-throughput microscopy image sets for validation. Nature Methods, 9(7), 637.
+- License: Public Domain / CC0-1.0 (Broad Bioimage Benchmark Collection).

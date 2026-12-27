@@ -1,0 +1,31 @@
+{
+  "model": "openai/gpt-6.3-astra",
+  "harness": "codex 0.163.0 via Harbor 1.4 (docker, 4 vCPUs, 8 GB RAM)",
+  "reasoning_effort": "xhigh",
+  "web_search": "disabled",
+  "valid_format": true,
+  "correct_count": 13,
+  "total": 15,
+  "continuous_score": 0.866667,
+  "binary_reward": 0,
+  "usage": {
+    "input_tokens": 4043646,
+    "output_tokens": 28461,
+    "reasoning_output_tokens": 12516
+  },
+  "mistakes": [
+    {
+      "query_id": "q_03",
+      "ground_truth": "B",
+      "predicted": "D",
+      "note": "Confused cross-plate DNA replication perturbation (B) with protein degradation (D)"
+    },
+    {
+      "query_id": "q_10",
+      "ground_truth": "D",
+      "predicted": "B",
+      "note": "Confused cross-plate protein degradation perturbation (D) with DNA replication (B)"
+    }
+  ],
+  "attribution": "Failure stems strictly from fine-grained subcellular morphological micro-perception across plates and distinct compounds (B vs D confusion), not prompt ambiguity, schema error, or timeout."
+}
