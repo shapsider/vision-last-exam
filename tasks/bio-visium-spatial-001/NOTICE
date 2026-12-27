@@ -1,0 +1,7 @@
+Data Provenance and Attribution Notice
+
+The H&E histopathology patches and spatial transcriptomics ground-truth molecular state labels in this task are derived from the 10x Genomics public Visium Spatial Gene Expression datasets:
+- Human Breast Cancer (Block A Section 1 & Section 2), Space Ranger 1.1.0:
+  - https://www.10xgenomics.com/datasets/human-breast-cancer-block-a-section-1-1-standard-1-1-0
+  - https://www.10xgenomics.com/datasets/human-breast-cancer-block-a-section-2-1-standard-1-1-0
+- License: Creative Commons Attribution 4.0 International (CC-BY-4.0), 10x Genomics.

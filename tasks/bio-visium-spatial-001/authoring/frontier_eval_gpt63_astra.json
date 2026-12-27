@@ -1,0 +1,24 @@
+{
+  "model": "openai/gpt-6.3-astra",
+  "harness": "codex 0.163.0 via Harbor 1.4 (docker, 4 vCPUs, 8 GB RAM)",
+  "reasoning_effort": "xhigh",
+  "web_search": "disabled",
+  "valid_format": true,
+  "correct_count": 4,
+  "total": 15,
+  "continuous_score": 0.266667,
+  "binary_reward": 0,
+  "usage": {
+    "input_tokens": 3649256,
+    "output_tokens": 28278,
+    "reasoning_output_tokens": 13043
+  },
+  "per_class_summary": {
+    "A_Tumor_Epithelial": "4/4 correct",
+    "B_Plasma_B_Cell": "0/3 correct",
+    "C_T_Macrophage": "0/3 correct",
+    "D_CAF_Collagen": "0/2 correct",
+    "E_Myoepithelial_Basal": "0/3 correct"
+  },
+  "attribution": "Model reliably separated solid tumor epithelial nests (4/4 on A), confirming prompt clarity and cross-section validity, but failed completely (0/11) to distinguish the four fine-grained stromal/immune/myoepithelial molecular states (B, C, D, E) across independent tissue sections."
+}
