@@ -1,6 +1,12 @@
-Data Provenance and Attribution Notice
+Data Provenance, License Grant, and Attribution Notice
 
-The fluorescence microscopy images in this task are derived from the Broad Bioimage Benchmark Collection dataset BBBC021v1 (MCF-7 breast cancer cells treated with small-molecule compounds, stained for DNA/DAPI, F-actin, and beta-tubulin):
-- Source: https://bbbc.broadinstitute.org/BBBC021
-- Citation: Caie, P. D., Walls, R. E., Ingleston-Orme, A., Daya, S., Houslay, T., Eagle, R., Roberts, M. E., & Carragher, N. O. (2010). High-content phenotypic profiling of drug response signatures across distinct cancer cells. Molecular Cancer Therapeutics, 9(6), 1913–1926; Ljosa, V., Sokolnicki, K. L., & Carpenter, A. E. (2012). Annotated high-throughput microscopy image sets for validation. Nature Methods, 9(7), 637.
-- License: Public Domain / CC0-1.0 (Broad Bioimage Benchmark Collection).
+The fluorescence microscopy images and mechanism-of-action (MOA) annotations in this task are derived from Broad Institute BBBC021v1 (MCF-7 breast cancer cells treated with small-molecule compounds, stained for DNA/DAPI, F-actin, and beta-tubulin), distributed in the Broad Institute Cell Painting Gallery as dataset `cpg0010-caie-drugresponse` (AWS Registry of Open Data):
+
+- Primary dataset page: https://bbbc.broadinstitute.org/BBBC021
+- Cell Painting Gallery entry (`cpg0010-caie-drugresponse`): https://github.com/broadinstitute/cellpainting-gallery#complete-datasets
+- Applicable redistribution license grant (`CC0-1.0`): https://github.com/broadinstitute/cellpainting-gallery/blob/main/LICENSE ("All data within the Cell Painting Gallery is released with a CC0 1.0 Universal (CC0 1.0) license.") and https://github.com/broadinstitute/cellpainting-gallery#citationlicense
+- Original copyright attribution: Images and ground truth originated from AstraZeneca Pharmaceuticals (Caie et al., 2010) and are curated and redistributed under CC0-1.0 via the Broad Institute Cell Painting Gallery.
+- Citations:
+  - Caie, P. D., Walls, R. E., Ingleston-Orme, A., Daya, S., Houslay, T., Eagle, R., Roberts, M. E., & Carragher, N. O. (2010). High-content phenotypic profiling of drug response signatures across distinct cancer cells. Molecular Cancer Therapeutics, 9(6), 1913–1926. https://doi.org/10.1158/1535-7163.MCT-09-1148
+  - Ljosa, V., Sokolnicki, K. L., & Carpenter, A. E. (2012). Annotated high-throughput microscopy image sets for validation. Nature Methods, 9(7), 637. https://doi.org/10.1038/nmeth.2083
+  - Weisbart, E., Kumar, A., Arevalo, J., Carpenter, A. E., Cimini, B. A., & Singh, S. (2024). Cell Painting Gallery: an open resource for image-based profiling. Nature Methods, 21, 1775–1777. https://doi.org/10.1038/s41592-024-02399-z

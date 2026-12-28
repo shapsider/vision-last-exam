@@ -5,7 +5,7 @@ In every image, the three fluorescence channels are mapped directly to the RGB c
 - **Green (`G`)**: Beta-tubulin microtubules
 - **Blue (`B`)**: Nuclear DNA (DAPI staining)
 
-Three labeled reference fields of view are provided for each MOA group (`A_1.png`–`A_3.png` through `F_1.png`–`F_3.png`). Fifteen unlabeled query fields of view (`q_01.png` through `q_15.png`) are drawn from **different experimental plates and chemically distinct compounds** belonging to the same six MOA classes (with non-uniform class counts across queries, randomly shuffled).
+Three labeled reference fields of view are provided for each MOA group (`A_1.png`–`A_3.png` through `F_1.png`–`F_3.png`). Fifteen unlabeled query fields of view (`q_01.png` through `q_15.png`) are drawn from **chemically distinct compounds (globally disjoint from all reference compounds) and, within each MOA class, from different experimental plates than that class's reference fields** (with non-uniform class counts across queries, randomly shuffled).
 
 Classify every query field of view (`q_01` through `q_15`) into its corresponding MOA group (`"A"`, `"B"`, `"C"`, `"D"`, `"E"`, or `"F"`).
 

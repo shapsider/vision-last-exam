@@ -7,7 +7,7 @@ artifacts = [
 [task]
 name = "vle/bio-cellpainting-moa-001"
 version = "0.1.0"
-description = "Cross-compound, cross-plate 6-way few-shot mechanism-of-action (MOA) classification from three-channel fluorescence cell microscopy (BBBC021)"
+description = "Cross-compound (per-class cross-plate) 6-way few-shot mechanism-of-action (MOA) classification from three-channel fluorescence cell microscopy (BBBC021 / cpg0010-caie-drugresponse)"
 keywords = ["vle", "superhuman-vision", "biology", "microscopy", "cell-painting", "moa", "fluorescence", "D03", "bio"]
 
 [metadata]
@@ -15,14 +15,14 @@ benchmark = "Vision's Last Exam (VLE)"
 domain = "D03 Life Sciences & Agri-Food"
 capability = "I. Micro-Perception"
 modality = "multi_image"
-source_platform = "broad_bbbc"
-source_id = "BBBC021v1"
+source_platform = "broad_cpg"
+source_id = "cpg0010-caie-drugresponse/BBBC021v1"
 source_license = "CC0-1.0"
 face_policy = "strict_zero_face"
 audio_removed = true
 image_count = 33
 image_resolution = "640x512"
-reward_rule = "binary pass/fail {0, 1}: 1 iff all 15 of 15 blind cross-compound, cross-plate query fields of view match their true MOA group among A-F (continuous correct/15 logged in report.json)"
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 15 of 15 blind cross-compound query fields of view match their true MOA group among A-F (continuous correct/15 logged in report.json)"
 
 [agent]
 timeout_sec = 7200
