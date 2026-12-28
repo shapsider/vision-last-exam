@@ -20,11 +20,15 @@ def normalize_group(raw) -> str:
 
 
 def unique_object_fields(pairs):
+    """Reject literal duplicate keys and keys that collide after whitespace trimming."""
     result = {}
+    seen_stripped = {}
     for key, value in pairs:
-        if key in result:
-            raise ValueError(f"duplicate JSON object key: {key!r}")
+        stripped = key.strip()
+        if key in result or stripped in seen_stripped:
+            raise ValueError(f"duplicate or whitespace-colliding JSON object key: {key!r}")
         result[key] = value
+        seen_stripped[stripped] = key
     return result
 
 
@@ -64,43 +68,51 @@ def main() -> int:
             pred_data = None
             report["error"] = f"invalid JSON: {e}"
 
-        if isinstance(pred_data, dict) and isinstance(pred_data.get("predictions"), dict):
-            raw_preds = pred_data["predictions"]
-            norm_map = {}
-            dup_norm = False
-            extra_keys = []
-            for rk, rv in raw_preds.items():
-                if not isinstance(rk, str):
-                    extra_keys.append(repr(rk))
-                    continue
-                nk = rk.strip()
-                if nk.endswith(".png"):
-                    nk = nk[:-4]
-                if nk not in gt_preds:
-                    extra_keys.append(rk)
-                elif nk in norm_map:
-                    dup_norm = True
-                else:
-                    norm_map[nk] = normalize_group(rv)
-
-            if extra_keys:
-                report["error"] = f"unexpected extra keys in predictions: {extra_keys}"
-            elif dup_norm:
-                report["error"] = "duplicate or aliased query keys in predictions"
+        if isinstance(pred_data, dict):
+            top_keys = set(pred_data.keys())
+            if top_keys != {"predictions"}:
+                report["error"] = (
+                    f"top-level JSON object must contain only the key 'predictions', got: {sorted(top_keys)}"
+                )
+            elif not isinstance(pred_data.get("predictions"), dict):
+                report["error"] = "'predictions' must be a JSON object"
             else:
-                pred_norm = {k: norm_map.get(k, "") for k in expected_keys}
-                report["pred_predictions"] = pred_norm
-                if all(pred_norm[k] in VALID_GROUPS for k in expected_keys):
-                    report["valid_format"] = True
-                    correct = sum(1 for k in expected_keys if pred_norm[k] == gt_preds[k])
-                    reward = round(correct / len(expected_keys), 6)
-                    report["correct_count"] = correct
-                    report["exact_match"] = (correct == len(expected_keys))
-                    report["reward"] = reward
+                raw_preds = pred_data["predictions"]
+                norm_map = {}
+                dup_norm = False
+                extra_keys = []
+                for rk, rv in raw_preds.items():
+                    if not isinstance(rk, str):
+                        extra_keys.append(repr(rk))
+                        continue
+                    nk = rk.strip()
+                    if nk.endswith(".png"):
+                        nk = nk[:-4]
+                    if nk not in gt_preds:
+                        extra_keys.append(rk)
+                    elif nk in norm_map:
+                        dup_norm = True
+                    else:
+                        norm_map[nk] = normalize_group(rv)
+
+                if extra_keys:
+                    report["error"] = f"unexpected extra keys in predictions: {extra_keys}"
+                elif dup_norm:
+                    report["error"] = "duplicate or aliased query keys in predictions"
                 else:
-                    report["error"] = (
-                        f"all keys {expected_keys} must each have one valid group label A-F, got: {pred_norm}"
-                    )
+                    pred_norm = {k: norm_map.get(k, "") for k in expected_keys}
+                    report["pred_predictions"] = pred_norm
+                    if all(pred_norm[k] in VALID_GROUPS for k in expected_keys):
+                        report["valid_format"] = True
+                        correct = sum(1 for k in expected_keys if pred_norm[k] == gt_preds[k])
+                        reward = round(correct / len(expected_keys), 6)
+                        report["correct_count"] = correct
+                        report["exact_match"] = (correct == len(expected_keys))
+                        report["reward"] = reward
+                    else:
+                        report["error"] = (
+                            f"all keys {expected_keys} must each have one valid group label A-F, got: {pred_norm}"
+                        )
         elif report["error"] is None:
             report["error"] = "JSON must be an object containing a 'predictions' object"
 
