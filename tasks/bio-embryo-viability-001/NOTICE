@@ -1,6 +1,10 @@
-Data Provenance, License Grant, and Attribution Notice
+Data Provenance, Processing, License Grant, and Attribution Notice
 
-The brightfield time-lapse microscopy videos and terminal developmental outcome labels in this task are derived from the BovEmbryo dataset (Bovine Embryo Time-Lapse Video Evaluation Dataset):
+The brightfield time-lapse microscopy videos and terminal developmental outcome labels in this task are derived from the BovEmbryo dataset (Bovine Embryo Time-Lapse Video Evaluation Dataset, curated by the BovEmbryo / `embryo-video-eval` team):
 - Source repository: https://huggingface.co/datasets/embryo-video-eval/bovine-embryo-video-evaluation
-- License: Creative Commons Attribution-NonCommercial 4.0 International (CC-BY-NC-4.0), provided strictly for non-commercial academic research and benchmark evaluation.
-- Data collection: Esco Medical MIRI Time-Lapse Incubator, single-embryo brightfield culture (~200 h biological development from zygote to Day 7), expert-annotated terminal outcomes.
+- License: Creative Commons Attribution-NonCommercial 4.0 International (CC-BY-NC-4.0), provided strictly for non-commercial academic research and benchmark evaluation (https://creativecommons.org/licenses/by-nc/4.0/).
+- Original data collection & annotation: Recorded on an Esco Medical MIRI Time-Lapse Incubator (38.5 C, 5% CO2, 5% O2, 1280x720 brightfield, 5-10 min capture interval spanning ~183-200 h from Day 0 zygote to Day 7 outcome); terminal outcomes annotated by domain specialists in bovine IVF/SCNT embryology (Fleiss' kappa = 0.77 on binary viability).
+- Modifications applied for this benchmark task:
+  1. Cropped each 1280x720 frame to the interior 680x680 circular microwell `[y=10:690, x=290:970]` to remove side black borders and bottom-right incubator timestamps, then downscaled to `320x320`.
+  2. Temporally truncated each sequence to the first 45% of its raw frame count (~82-90 h pre-compaction cleavage window) and uniformly resampled 90 frames.
+  3. Transcoded to silent (`-an`, metadata-stripped) H.264 `.mp4` at `10 fps` (`9.0 s` playback).

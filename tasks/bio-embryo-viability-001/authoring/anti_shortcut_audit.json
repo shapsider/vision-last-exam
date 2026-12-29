@@ -1,0 +1,7 @@
+{
+  "n_clips": 12,
+  "file_size_baseline_best": "8/12 (binary reward = 0)",
+  "static_first_frame_loo_1nn": "4/12 (binary reward = 0)",
+  "static_last_frame_loo_1nn": "7/12 (binary reward = 0)",
+  "simple_3feat_motion_loo_1nn": "8/12 (binary reward = 0)"
+}

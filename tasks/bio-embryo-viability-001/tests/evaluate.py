@@ -8,12 +8,6 @@ from pathlib import Path
 VALID_LABELS = {"blastocyst", "degenerate"}
 
 
-def normalize_label(raw) -> str:
-    if not isinstance(raw, str):
-        return ""
-    return raw.strip().lower()
-
-
 def unique_object_fields(pairs):
     """Reject literal duplicate keys and keys that collide after whitespace trimming."""
     result = {}
@@ -36,7 +30,7 @@ def main() -> int:
     args = parser.parse_args()
 
     gt_data = json.loads(args.gt.read_text(encoding="utf-8"))
-    gt_preds = {k: normalize_label(v) for k, v in gt_data["predictions"].items()}
+    gt_preds = dict(gt_data["predictions"])
     expected_keys = sorted(gt_preds.keys())
 
     report = {
@@ -73,41 +67,24 @@ def main() -> int:
                 report["error"] = "'predictions' must be a JSON object"
             else:
                 raw_preds = pred_data["predictions"]
-                norm_map = {}
-                dup_norm = False
-                extra_keys = []
-                for rk, rv in raw_preds.items():
-                    if not isinstance(rk, str):
-                        extra_keys.append(repr(rk))
-                        continue
-                    nk = rk.strip()
-                    if nk.endswith(".mp4"):
-                        nk = nk[:-4]
-                    if nk not in gt_preds:
-                        extra_keys.append(rk)
-                    elif nk in norm_map:
-                        dup_norm = True
-                    else:
-                        norm_map[nk] = normalize_label(rv)
-
-                if extra_keys:
-                    report["error"] = f"unexpected extra keys in predictions: {extra_keys}"
-                elif dup_norm:
-                    report["error"] = "duplicate or aliased clip keys in predictions"
+                if set(raw_preds.keys()) != set(expected_keys):
+                    report["error"] = (
+                        f"prediction keys must match {expected_keys} exactly, got: {sorted(raw_preds.keys())}"
+                    )
+                elif not all(isinstance(raw_preds[k], str) and raw_preds[k] in VALID_LABELS for k in expected_keys):
+                    report["pred_predictions"] = {k: raw_preds.get(k) for k in expected_keys}
+                    report["error"] = (
+                        f"all keys {expected_keys} must have exact lowercase label 'blastocyst' or 'degenerate'"
+                    )
                 else:
-                    pred_norm = {k: norm_map.get(k, "") for k in expected_keys}
+                    pred_norm = {k: raw_preds[k] for k in expected_keys}
                     report["pred_predictions"] = pred_norm
-                    if all(pred_norm[k] in VALID_LABELS for k in expected_keys):
-                        report["valid_format"] = True
-                        correct = sum(1 for k in expected_keys if pred_norm[k] == gt_preds[k])
-                        reward = round(correct / len(expected_keys), 6)
-                        report["correct_count"] = correct
-                        report["exact_match"] = (correct == len(expected_keys))
-                        report["reward"] = reward
-                    else:
-                        report["error"] = (
-                            f"all keys {expected_keys} must each be 'blastocyst' or 'degenerate', got: {pred_norm}"
-                        )
+                    report["valid_format"] = True
+                    correct = sum(1 for k in expected_keys if pred_norm[k] == gt_preds[k])
+                    reward = round(correct / len(expected_keys), 6)
+                    report["correct_count"] = correct
+                    report["exact_match"] = (correct == len(expected_keys))
+                    report["reward"] = reward
         elif report["error"] is None:
             report["error"] = "JSON must be an object containing a 'predictions' object"
 
