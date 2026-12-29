@@ -1,0 +1,6 @@
+Data Provenance, License Grant, and Attribution Notice
+
+The brightfield time-lapse microscopy videos and terminal developmental outcome labels in this task are derived from the BovEmbryo dataset (Bovine Embryo Time-Lapse Video Evaluation Dataset):
+- Source repository: https://huggingface.co/datasets/embryo-video-eval/bovine-embryo-video-evaluation
+- License: Creative Commons Attribution-NonCommercial 4.0 International (CC-BY-NC-4.0), provided strictly for non-commercial academic research and benchmark evaluation.
+- Data collection: Esco Medical MIRI Time-Lapse Incubator, single-embryo brightfield culture (~200 h biological development from zygote to Day 7), expert-annotated terminal outcomes.

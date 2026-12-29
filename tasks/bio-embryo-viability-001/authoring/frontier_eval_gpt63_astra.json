@@ -1,0 +1,24 @@
+{
+  "model": "openai/gpt-6.3-astra",
+  "harness": "codex 0.163.0 via Harbor 1.4 (docker, 4 vCPUs, 8 GB RAM)",
+  "reasoning_effort": "xhigh",
+  "web_search": "disabled",
+  "truncation_fraction": 0.45,
+  "valid_format": true,
+  "correct_count": 8,
+  "total": 12,
+  "continuous_score": 0.666667,
+  "binary_reward": 0,
+  "usage": {
+    "input_tokens": 3980133,
+    "output_tokens": 17787,
+    "reasoning_output_tokens": 9179
+  },
+  "mistakes": [
+    {"clip_id": "clip_02", "ground_truth": "degenerate", "predicted": "blastocyst", "type": "false_positive"},
+    {"clip_id": "clip_03", "ground_truth": "blastocyst", "predicted": "degenerate", "type": "false_negative"},
+    {"clip_id": "clip_07", "ground_truth": "blastocyst", "predicted": "degenerate", "type": "false_negative"},
+    {"clip_id": "clip_11", "ground_truth": "degenerate", "predicted": "blastocyst", "type": "false_positive"}
+  ],
+  "calibration_note": "At 72% truncation (post-compaction morula stage), the same model solved 12/12, confirming zero label ambiguity and clear developmental trajectories; moving truncation to 45% (pre-compaction ~Day 3.2 early cleavage window) drops accuracy cleanly to 8/12 (66.67%, reward = 0) with symmetric false positives and false negatives."
+}
