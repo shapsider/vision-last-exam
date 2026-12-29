@@ -1,0 +1,37 @@
+{
+  "model": "openai/gpt-6.3-astra",
+  "harness": "codex 0.163.0 via Harbor 1.4 (docker, 4 vCPUs, 8 GB RAM)",
+  "reasoning_effort": "xhigh",
+  "web_search": "disabled",
+  "valid_format": true,
+  "correct_count": 13,
+  "total": 16,
+  "continuous_score": 0.8125,
+  "binary_reward": 0,
+  "usage": {
+    "input_tokens": 2156089,
+    "output_tokens": 11014,
+    "reasoning_output_tokens": 3496
+  },
+  "mistakes": [
+    {
+      "query_id": "q_03",
+      "ground_truth": "F",
+      "predicted": "E",
+      "note": "Confused discrete circular Nuclear bodies (F) with irregular Nuclear speckles (E)"
+    },
+    {
+      "query_id": "q_04",
+      "ground_truth": "D",
+      "predicted": "F",
+      "note": "Confused sub-nucleolar Nucleoli fibrillar center beads (D) with isolated Nuclear bodies (F)"
+    },
+    {
+      "query_id": "q_11",
+      "ground_truth": "F",
+      "predicted": "A",
+      "note": "Confused Nuclear bodies (F) with diffuse Nucleoplasm (A)"
+    }
+  ],
+  "attribution": "Model solved 13/16 cross-gene queries (100% on A/B/C/E), proving strong visual well-posedness and zero prompt ambiguity, while failing specifically on ultra-fine punctate intranuclear discrimination (Nuclear bodies F vs Nucleoli fibrillar center D vs Nuclear speckles E)."
+}

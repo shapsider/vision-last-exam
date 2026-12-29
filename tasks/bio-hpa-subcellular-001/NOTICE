@@ -1,0 +1,7 @@
+Data Provenance, License Grant, and Attribution Notice
+
+The confocal immunofluorescence microscopy images and validated subcellular localization ground truth in this task are derived from the Human Protein Atlas (HPA) Subcellular Section:
+- Primary portal: https://www.proteinatlas.org/humanproteome/subcellular
+- Official license page (CC-BY-SA-3.0): https://www.proteinatlas.org/about/licence ("All data in the Human Protein Atlas is released under the Creative Commons Attribution-ShareAlike 3.0 International License.")
+- Citation: Thul, P. J., Åkesson, L., Wiking, M., Mahdessian, D., Geladaki, A., Ait Blal, H., Alm, T., Asplund, A., Björk, L., Breckels, L. M., Bäckström, A., Danielsson, F., Fagerberg, L., Fall, J., Gatto, L., Gnann, C., Hober, S., Hjelmare, M., Johansson, F., ... & Lundberg, E. (2017). A subcellular map of the human proteome. Science, 356(6340), eaal3321. https://doi.org/10.1126/science.aal3321
+- License: Creative Commons Attribution-ShareAlike 3.0 International (CC-BY-SA-3.0).

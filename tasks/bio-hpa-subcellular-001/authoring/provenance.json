@@ -1,0 +1,528 @@
+[
+  {
+    "group": "A",
+    "location": "Nucleoplasm",
+    "ensg": "ENSG00000154262",
+    "gene": "ABCA6",
+    "reliability": "Enhanced",
+    "image_url": "https://images.proteinatlas.org/64878/1375_B5_1_blue_red_green.jpg",
+    "orig_size": [
+      2048,
+      2048
+    ],
+    "local_file": "A__ABCA6__ENSG00000154262.jpg",
+    "split": "reference",
+    "asset_path": "reference/A_1.png"
+  },
+  {
+    "group": "A",
+    "location": "Nucleoplasm",
+    "ensg": "ENSG00000183260",
+    "gene": "ABHD16B",
+    "reliability": "Enhanced",
+    "image_url": "https://images.proteinatlas.org/59272/1185_H3_1_blue_red_green.jpg",
+    "orig_size": [
+      2048,
+      2048
+    ],
+    "local_file": "A__ABHD16B__ENSG00000183260.jpg",
+    "split": "reference",
+    "asset_path": "reference/A_2.png"
+  },
+  {
+    "group": "A",
+    "location": "Nucleoplasm",
+    "ensg": "ENSG00000106013",
+    "gene": "ANKRD7",
+    "reliability": "Enhanced",
+    "image_url": "https://images.proteinatlas.org/43489/516_E5_1_blue_red_green.jpg",
+    "orig_size": [
+      2048,
+      2048
+    ],
+    "local_file": "A__ANKRD7__ENSG00000106013.jpg",
+    "split": "reference",
+    "asset_path": "reference/A_3.png"
+  },
+  {
+    "group": "B",
+    "location": "Nuclear membrane",
+    "ensg": "ENSG00000137404",
+    "gene": "NRM",
+    "reliability": "Enhanced",
+    "image_url": "https://images.proteinatlas.org/72545/1608_C12_1_blue_red_green.jpg",
+    "orig_size": [
+      2048,
+      2048
+    ],
+    "local_file": "B__NRM__ENSG00000137404.jpg",
+    "split": "reference",
+    "asset_path": "reference/B_1.png"
+  },
+  {
+    "group": "B",
+    "location": "Nuclear membrane",
+    "ensg": "ENSG00000164828",
+    "gene": "SUN1",
+    "reliability": "Enhanced",
+    "image_url": "https://images.proteinatlas.org/8346/20_C1_1_blue_red_green.jpg",
+    "orig_size": [
+      1728,
+      1728
+    ],
+    "local_file": "B__SUN1__ENSG00000164828.jpg",
+    "split": "reference",
+    "asset_path": "reference/B_2.png"
+  },
+  {
+    "group": "B",
+    "location": "Nuclear membrane",
+    "ensg": "ENSG00000120802",
+    "gene": "TMPO",
+    "reliability": "Enhanced",
+    "image_url": "https://images.proteinatlas.org/70805/1891_B22_18_cr5ba0a89307ec6_blue_red_green.jpg",
+    "orig_size": [
+      2048,
+      2048
+    ],
+    "local_file": "B__TMPO__ENSG00000120802.jpg",
+    "split": "reference",
+    "asset_path": "reference/B_3.png"
+  },
+  {
+    "group": "C",
+    "location": "Nucleoli",
+    "ensg": "ENSG00000005100",
+    "gene": "DHX33",
+    "reliability": "Enhanced",
+    "image_url": "https://images.proteinatlas.org/71536/1400_B9_1_blue_red_green.jpg",
+    "orig_size": [
+      2048,
+      2048
+    ],
+    "local_file": "C__DHX33__ENSG00000005100.jpg",
+    "split": "reference",
+    "asset_path": "reference/C_1.png"
+  },
+  {
+    "group": "C",
+    "location": "Nucleoli",
+    "ensg": "ENSG00000146909",
+    "gene": "NOM1",
+    "reliability": "Enhanced",
+    "image_url": "https://images.proteinatlas.org/19866/1189_A11_1_blue_red_green.jpg",
+    "orig_size": [
+      2048,
+      2048
+    ],
+    "local_file": "C__NOM1__ENSG00000146909.jpg",
+    "split": "reference",
+    "asset_path": "reference/C_2.png"
+  },
+  {
+    "group": "C",
+    "location": "Nucleoli",
+    "ensg": "ENSG00000048162",
+    "gene": "NOP16",
+    "reliability": "Enhanced",
+    "image_url": "https://images.proteinatlas.org/36506/403_A6_1_blue_red_green.jpg",
+    "orig_size": [
+      2048,
+      2048
+    ],
+    "local_file": "C__NOP16__ENSG00000048162.jpg",
+    "split": "reference",
+    "asset_path": "reference/C_3.png"
+  },
+  {
+    "group": "D",
+    "location": "Nucleoli fibrillar center",
+    "ensg": "ENSG00000166197",
+    "gene": "NOLC1",
+    "reliability": "Enhanced",
+    "image_url": "https://images.proteinatlas.org/37366/434_F3_3_blue_red_green.jpg",
+    "orig_size": [
+      2048,
+      2048
+    ],
+    "local_file": "D__NOLC1__ENSG00000166197.jpg",
+    "split": "reference",
+    "asset_path": "reference/D_1.png"
+  },
+  {
+    "group": "D",
+    "location": "Nucleoli fibrillar center",
+    "ensg": "ENSG00000070814",
+    "gene": "TCOF1",
+    "reliability": "Enhanced",
+    "image_url": "https://images.proteinatlas.org/38237/428_G10_1_blue_red_green.jpg",
+    "orig_size": [
+      2048,
+      2048
+    ],
+    "local_file": "D__TCOF1__ENSG00000070814.jpg",
+    "split": "reference",
+    "asset_path": "reference/D_2.png"
+  },
+  {
+    "group": "D",
+    "location": "Nucleoli fibrillar center",
+    "ensg": "ENSG00000108312",
+    "gene": "UBTF",
+    "reliability": "Enhanced",
+    "image_url": "https://images.proteinatlas.org/4611/667_C2_1_blue_red_green.jpg",
+    "orig_size": [
+      2048,
+      2048
+    ],
+    "local_file": "D__UBTF__ENSG00000108312.jpg",
+    "split": "reference",
+    "asset_path": "reference/D_3.png"
+  },
+  {
+    "group": "E",
+    "location": "Nuclear speckles",
+    "ensg": "ENSG00000166181",
+    "gene": "API5",
+    "reliability": "Enhanced",
+    "image_url": "https://images.proteinatlas.org/26598/212_C4_1_blue_red_green.jpg",
+    "orig_size": [
+      2048,
+      2048
+    ],
+    "local_file": "E__API5__ENSG00000166181.jpg",
+    "split": "reference",
+    "asset_path": "reference/E_1.png"
+  },
+  {
+    "group": "E",
+    "location": "Nuclear speckles",
+    "ensg": "ENSG00000076108",
+    "gene": "BAZ2A",
+    "reliability": "Enhanced",
+    "image_url": "https://images.proteinatlas.org/5782/1113_H1_1_blue_red_green.jpg",
+    "orig_size": [
+      2048,
+      2048
+    ],
+    "local_file": "E__BAZ2A__ENSG00000076108.jpg",
+    "split": "reference",
+    "asset_path": "reference/E_2.png"
+  },
+  {
+    "group": "E",
+    "location": "Nuclear speckles",
+    "ensg": "ENSG00000273559",
+    "gene": "CWC25",
+    "reliability": "Enhanced",
+    "image_url": "https://images.proteinatlas.org/14874/620_B1_3_blue_red_green.jpg",
+    "orig_size": [
+      2048,
+      2048
+    ],
+    "local_file": "E__CWC25__ENSG00000273559.jpg",
+    "split": "reference",
+    "asset_path": "reference/E_3.png"
+  },
+  {
+    "group": "F",
+    "location": "Nuclear bodies",
+    "ensg": "ENSG00000102977",
+    "gene": "ACD",
+    "reliability": "Enhanced",
+    "image_url": "https://images.proteinatlas.org/49411/725_D6_6_blue_red_green.jpg",
+    "orig_size": [
+      2048,
+      2048
+    ],
+    "local_file": "F__ACD__ENSG00000102977.jpg",
+    "split": "reference",
+    "asset_path": "reference/F_1.png"
+  },
+  {
+    "group": "F",
+    "location": "Nuclear bodies",
+    "ensg": "ENSG00000140464",
+    "gene": "PML",
+    "reliability": "Enhanced",
+    "image_url": "https://images.proteinatlas.org/10194/921_B10_3_blue_red_green.jpg",
+    "orig_size": [
+      2048,
+      2048
+    ],
+    "local_file": "F__PML__ENSG00000140464.jpg",
+    "split": "reference",
+    "asset_path": "reference/F_2.png"
+  },
+  {
+    "group": "F",
+    "location": "Nuclear bodies",
+    "ensg": "ENSG00000092330",
+    "gene": "TINF2",
+    "reliability": "Enhanced",
+    "image_url": "https://images.proteinatlas.org/59061/1020_F11_1_blue_red_green.jpg",
+    "orig_size": [
+      2048,
+      2048
+    ],
+    "local_file": "F__TINF2__ENSG00000092330.jpg",
+    "split": "reference",
+    "asset_path": "reference/F_3.png"
+  },
+  {
+    "group": "A",
+    "location": "Nucleoplasm",
+    "ensg": "ENSG00000021776",
+    "gene": "AQR",
+    "reliability": "Enhanced",
+    "image_url": "https://images.proteinatlas.org/40624/1468_A10_4_blue_red_green.jpg",
+    "orig_size": [
+      2048,
+      2048
+    ],
+    "local_file": "A__AQR__ENSG00000021776.jpg",
+    "split": "query",
+    "query_id": "q_01",
+    "asset_path": "queries/q_01.png"
+  },
+  {
+    "group": "B",
+    "location": "Nuclear membrane",
+    "ensg": "ENSG00000161904",
+    "gene": "LEMD2",
+    "reliability": "Supported",
+    "image_url": "https://images.proteinatlas.org/17340/138_D12_1_blue_red_green.jpg",
+    "orig_size": [
+      1728,
+      1728
+    ],
+    "local_file": "B__LEMD2__ENSG00000161904.jpg",
+    "split": "query",
+    "query_id": "q_02",
+    "asset_path": "queries/q_02.png"
+  },
+  {
+    "group": "F",
+    "location": "Nuclear bodies",
+    "ensg": "ENSG00000085224",
+    "gene": "ATRX",
+    "reliability": "Supported",
+    "image_url": "https://images.proteinatlas.org/64684/1152_C9_1_blue_red_green.jpg",
+    "orig_size": [
+      2048,
+      2048
+    ],
+    "local_file": "F__ATRX__ENSG00000085224.jpg",
+    "split": "query",
+    "query_id": "q_03",
+    "asset_path": "queries/q_03.png"
+  },
+  {
+    "group": "D",
+    "location": "Nucleoli fibrillar center",
+    "ensg": "ENSG00000206262",
+    "gene": "FOXL2NB",
+    "reliability": "Enhanced",
+    "image_url": "https://images.proteinatlas.org/61017/1335_C6_2_blue_red_green.jpg",
+    "orig_size": [
+      2048,
+      2048
+    ],
+    "local_file": "D__FOXL2NB__ENSG00000206262.jpg",
+    "split": "query",
+    "query_id": "q_04",
+    "asset_path": "queries/q_04.png"
+  },
+  {
+    "group": "D",
+    "location": "Nucleoli fibrillar center",
+    "ensg": "ENSG00000101361",
+    "gene": "NOP56",
+    "reliability": "Enhanced",
+    "image_url": "https://images.proteinatlas.org/49918/736_G9_1_blue_red_green.jpg",
+    "orig_size": [
+      2048,
+      2048
+    ],
+    "local_file": "D__NOP56__ENSG00000101361.jpg",
+    "split": "query",
+    "query_id": "q_05",
+    "asset_path": "queries/q_05.png"
+  },
+  {
+    "group": "C",
+    "location": "Nucleoli",
+    "ensg": "ENSG00000111641",
+    "gene": "NOP2",
+    "reliability": "Enhanced",
+    "image_url": "https://images.proteinatlas.org/40119/1888_H3_3_blue_red_green.jpg",
+    "orig_size": [
+      2048,
+      2048
+    ],
+    "local_file": "C__NOP2__ENSG00000111641.jpg",
+    "split": "query",
+    "query_id": "q_06",
+    "asset_path": "queries/q_06.png"
+  },
+  {
+    "group": "F",
+    "location": "Nuclear bodies",
+    "ensg": "ENSG00000166454",
+    "gene": "ATMIN",
+    "reliability": "Supported",
+    "image_url": "https://images.proteinatlas.org/54967/859_B7_2_blue_red_green.jpg",
+    "orig_size": [
+      2048,
+      2048
+    ],
+    "local_file": "F__ATMIN__ENSG00000166454.jpg",
+    "split": "query",
+    "query_id": "q_07",
+    "asset_path": "queries/q_07.png"
+  },
+  {
+    "group": "C",
+    "location": "Nucleoli",
+    "ensg": "ENSG00000129347",
+    "gene": "KRI1",
+    "reliability": "Enhanced",
+    "image_url": "https://images.proteinatlas.org/43110/712_D3_1_blue_red_green.jpg",
+    "orig_size": [
+      2048,
+      2048
+    ],
+    "local_file": "C__KRI1__ENSG00000129347.jpg",
+    "split": "query",
+    "query_id": "q_08",
+    "asset_path": "queries/q_08.png"
+  },
+  {
+    "group": "E",
+    "location": "Nuclear speckles",
+    "ensg": "ENSG00000198563",
+    "gene": "DDX39B",
+    "reliability": "Enhanced",
+    "image_url": "https://images.proteinatlas.org/34012/924_A12_1_blue_red_green.jpg",
+    "orig_size": [
+      2048,
+      2048
+    ],
+    "local_file": "E__DDX39B__ENSG00000198563.jpg",
+    "split": "query",
+    "query_id": "q_09",
+    "asset_path": "queries/q_09.png"
+  },
+  {
+    "group": "B",
+    "location": "Nuclear membrane",
+    "ensg": "ENSG00000047410",
+    "gene": "TPR",
+    "reliability": "Enhanced",
+    "image_url": "https://images.proteinatlas.org/19661/1772_B6_4_blue_red_green.jpg",
+    "orig_size": [
+      2048,
+      2048
+    ],
+    "local_file": "B__TPR__ENSG00000047410.jpg",
+    "split": "query",
+    "query_id": "q_10",
+    "asset_path": "queries/q_10.png"
+  },
+  {
+    "group": "F",
+    "location": "Nuclear bodies",
+    "ensg": "ENSG00000134107",
+    "gene": "BHLHE40",
+    "reliability": "Supported",
+    "image_url": "https://images.proteinatlas.org/28922/583_A10_1_blue_red_green.jpg",
+    "orig_size": [
+      2048,
+      2048
+    ],
+    "local_file": "F__BHLHE40__ENSG00000134107.jpg",
+    "split": "query",
+    "query_id": "q_11",
+    "asset_path": "queries/q_11.png"
+  },
+  {
+    "group": "A",
+    "location": "Nucleoplasm",
+    "ensg": "ENSG00000157999",
+    "gene": "ANKRD61",
+    "reliability": "Enhanced",
+    "image_url": "https://images.proteinatlas.org/29511/1276_G2_1_blue_red_green.jpg",
+    "orig_size": [
+      2048,
+      2048
+    ],
+    "local_file": "A__ANKRD61__ENSG00000157999.jpg",
+    "split": "query",
+    "query_id": "q_12",
+    "asset_path": "queries/q_12.png"
+  },
+  {
+    "group": "D",
+    "location": "Nucleoli fibrillar center",
+    "ensg": "ENSG00000125482",
+    "gene": "TTF1",
+    "reliability": "Supported",
+    "image_url": "https://images.proteinatlas.org/51105/713_B12_1_blue_red_green.jpg",
+    "orig_size": [
+      2048,
+      2048
+    ],
+    "local_file": "D__TTF1__ENSG00000125482.jpg",
+    "split": "query",
+    "query_id": "q_13",
+    "asset_path": "queries/q_13.png"
+  },
+  {
+    "group": "E",
+    "location": "Nuclear speckles",
+    "ensg": "ENSG00000111678",
+    "gene": "C12orf57",
+    "reliability": "Enhanced",
+    "image_url": "https://images.proteinatlas.org/46182/1605_A2_2_blue_red_green.jpg",
+    "orig_size": [
+      2048,
+      2048
+    ],
+    "local_file": "E__C12orf57__ENSG00000111678.jpg",
+    "split": "query",
+    "query_id": "q_14",
+    "asset_path": "queries/q_14.png"
+  },
+  {
+    "group": "E",
+    "location": "Nuclear speckles",
+    "ensg": "ENSG00000029363",
+    "gene": "BCLAF1",
+    "reliability": "Enhanced",
+    "image_url": "https://images.proteinatlas.org/27770/497_F10_1_blue_red_green.jpg",
+    "orig_size": [
+      2048,
+      2048
+    ],
+    "local_file": "E__BCLAF1__ENSG00000029363.jpg",
+    "split": "query",
+    "query_id": "q_15",
+    "asset_path": "queries/q_15.png"
+  },
+  {
+    "group": "C",
+    "location": "Nucleoli",
+    "ensg": "ENSG00000143748",
+    "gene": "NVL",
+    "reliability": "Enhanced",
+    "image_url": "https://images.proteinatlas.org/28219/1176_B1_2_blue_red_green.jpg",
+    "orig_size": [
+      2048,
+      2048
+    ],
+    "local_file": "C__NVL__ENSG00000143748.jpg",
+    "split": "query",
+    "query_id": "q_16",
+    "asset_path": "queries/q_16.png"
+  }
+]

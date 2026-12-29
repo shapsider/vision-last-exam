@@ -1,0 +1,198 @@
+{
+  "n_references": 18,
+  "n_queries": 16,
+  "naive_rgb_hist_centroid": "6/16",
+  "intranuclear_geometry_centroid": "7/16",
+  "per_query_geometry": {
+    "q_01": {
+      "gt": "A",
+      "pred": "A",
+      "match": true
+    },
+    "q_02": {
+      "gt": "B",
+      "pred": "F",
+      "match": false
+    },
+    "q_03": {
+      "gt": "F",
+      "pred": "E",
+      "match": false
+    },
+    "q_04": {
+      "gt": "D",
+      "pred": "D",
+      "match": true
+    },
+    "q_05": {
+      "gt": "D",
+      "pred": "C",
+      "match": false
+    },
+    "q_06": {
+      "gt": "C",
+      "pred": "D",
+      "match": false
+    },
+    "q_07": {
+      "gt": "F",
+      "pred": "F",
+      "match": true
+    },
+    "q_08": {
+      "gt": "C",
+      "pred": "D",
+      "match": false
+    },
+    "q_09": {
+      "gt": "E",
+      "pred": "F",
+      "match": false
+    },
+    "q_10": {
+      "gt": "B",
+      "pred": "B",
+      "match": true
+    },
+    "q_11": {
+      "gt": "F",
+      "pred": "F",
+      "match": true
+    },
+    "q_12": {
+      "gt": "A",
+      "pred": "A",
+      "match": true
+    },
+    "q_13": {
+      "gt": "D",
+      "pred": "C",
+      "match": false
+    },
+    "q_14": {
+      "gt": "E",
+      "pred": "D",
+      "match": false
+    },
+    "q_15": {
+      "gt": "E",
+      "pred": "E",
+      "match": true
+    },
+    "q_16": {
+      "gt": "C",
+      "pred": "F",
+      "match": false
+    }
+  },
+  "significant_anova_features_p_lt_0_01": {
+    "green_in_nuc_mean": {
+      "F": 5.984,
+      "p_value": 0.0006938,
+      "class_means": {
+        "A": 0.347,
+        "B": 0.333,
+        "C": 0.188,
+        "D": 0.144,
+        "E": 0.386,
+        "F": 0.289
+      }
+    },
+    "green_in_nuc_std": {
+      "F": 5.069,
+      "p_value": 0.00197,
+      "class_means": {
+        "A": 0.219,
+        "B": 0.183,
+        "C": 0.203,
+        "D": 0.179,
+        "E": 0.22,
+        "F": 0.185
+      }
+    },
+    "green_cov_35": {
+      "F": 4.389,
+      "p_value": 0.004477,
+      "class_means": {
+        "A": 0.406,
+        "B": 0.392,
+        "C": 0.162,
+        "D": 0.099,
+        "E": 0.511,
+        "F": 0.325
+      }
+    },
+    "rim_vs_core_ratio": {
+      "F": 9.513,
+      "p_value": 2.18e-05,
+      "class_means": {
+        "A": 0.462,
+        "B": 1.463,
+        "C": 0.306,
+        "D": 0.397,
+        "E": 0.442,
+        "F": 0.643
+      }
+    },
+    "rim_green_mean": {
+      "F": 18.315,
+      "p_value": 4.611e-08,
+      "class_means": {
+        "A": 0.183,
+        "B": 0.442,
+        "C": 0.08,
+        "D": 0.077,
+        "E": 0.194,
+        "F": 0.195
+      }
+    },
+    "core_green_mean": {
+      "F": 5.161,
+      "p_value": 0.001768,
+      "class_means": {
+        "A": 0.38,
+        "B": 0.309,
+        "C": 0.213,
+        "D": 0.16,
+        "E": 0.421,
+        "F": 0.307
+      }
+    },
+    "puncta_per_nuc_area": {
+      "F": 6.956,
+      "p_value": 0.0002462,
+      "class_means": {
+        "A": 79.052,
+        "B": 65.341,
+        "C": 29.169,
+        "D": 17.306,
+        "E": 42.653,
+        "F": 69.069
+      }
+    },
+    "puncta_highfreq_std": {
+      "F": 9.275,
+      "p_value": 2.689e-05,
+      "class_means": {
+        "A": 0.122,
+        "B": 0.098,
+        "C": 0.079,
+        "D": 0.087,
+        "E": 0.104,
+        "F": 0.104
+      }
+    },
+    "dapi_hole_green_enrichment": {
+      "F": 6.779,
+      "p_value": 0.0002959,
+      "class_means": {
+        "A": 0.752,
+        "B": 0.816,
+        "C": 1.299,
+        "D": 1.318,
+        "E": 1.097,
+        "F": 0.916
+      }
+    }
+  }
+}
