@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/bio-cryoet-oblique-slice-001"
+version = "0.1.0"
+description = "Multi-species 3D cryo-electron tomography (Cryo-ET) 7-DOF Sim(3) thick oblique sub-lamella inversion and dual cytoplasm/envelope morphometry across 12 micrographs in 6 tomograms (CZII POPSICLE)"
+keywords = ["vle", "superhuman-vision", "biology", "cryo-et", "tomography", "sublamella", "bacteria", "sim3", "D03", "bio"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D03 Life Sciences & Agri-Food"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+source_platform = "cryoet_data_portal"
+source_id = "CZII-10350-POPSICLE"
+source_license = "CC0-1.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "352x352"
+video_fps = 16
+video_duration_sec = 7.0
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 12 slice records are schema-valid and at least 10 of 12 oblique Cryo-ET sub-lamellae simultaneously recover exact tomogram_id, 3D center error <= 8.0 voxels, u_vec/v_vec angular error <= 7.0 deg, scale error <= 0.07, cytoplasm_fraction error <= 0.055, and envelope_fraction error <= 0.045"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

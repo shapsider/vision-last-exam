@@ -1,0 +1,10 @@
+Data Provenance, Processing, License Grant, and Attribution Notice
+
+The 3D cryo-electron tomograms and ground-truth bacterial cytoplasm/periplasm/membrane segmentation masks in this task originate from the POPSICLE Gram-negative bacterial envelope cryo-ET dataset on the Chan Zuckerberg Imaging Institute (CZII) CryoET Data Portal (Deposition 10350, mirrored at `Emulated-Inc/sci-bacterial-envelope-cryoet`):
+- Primary portal & deposition: https://cryoetdataportal.czscience.com/depositions/10350
+- Mirror repository: https://huggingface.co/datasets/Emulated-Inc/sci-bacterial-envelope-cryoet
+- License grant (`CC0-1.0`): Public Domain Dedication (CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/).
+- Species included (`T01`–`T06`): *Bdellovibrio bacteriovorus* (CZII 10155, 2 tomograms), *Coxiella burnetii* (CZII 10053), *Hyphomonas neptunium* (CZII 10162), and *Legionella pneumophila* (CZII 10065, 2 tomograms) at 40 Å (4.0 nm) isotropic voxel spacing.
+- Modifications applied for this benchmark task:
+  1. Center-cropped six 3D float32 tomograms to `(Z=112, Y=352, X=352)`, percentile-normalized intensities, and encoded axial Z-stacks as metadata-stripped silent H.264 `.mp4` videos (`16 fps`, `7.0 s`).
+  2. Projected 12 shuffled `72x72` oblique `9`-layer (`36 nm` at `scale=1.0`) sub-lamella micrographs (`35°–62°` tilt, arbitrary in-plane rotation, chirality, and scale) strictly inside the 3D tomogram bounds and computed exact mid-plane (`k = 0`) `cytoplasm_fraction` (`label == 1`) and `envelope_fraction` (`label in {2, 3}`, inner membrane + periplasmic space + outer membrane) from the paired POPSICLE expert 3D masks.

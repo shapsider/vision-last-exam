@@ -1,0 +1,56 @@
+{
+  "model": "openai/gpt-6.3-astra",
+  "harness": "codex 0.163.0 via Harbor 1.4 (strictly airgapped Docker with network_mode=no-network + egress firewall, 4 vCPUs, 8 GB RAM)",
+  "reasoning_effort": "high",
+  "web_search": "disabled",
+  "airgapped": true,
+  "valid_format": true,
+  "matched_slices": 7,
+  "tomogram_correct_count": 12,
+  "pose_correct_count": 12,
+  "morphometry_both_correct_count": 7,
+  "min_matched_required": 10,
+  "total": 12,
+  "continuous_score": 0.583333,
+  "binary_reward": 0,
+  "usage": {
+    "agent_steps": 110,
+    "runtime_sec": 2068,
+    "input_tokens": 6645905,
+    "cached_input_tokens": 4961742,
+    "output_tokens": 34425
+  },
+  "failures": [
+    {
+      "slice_id": "S01",
+      "tomogram_id": "T02",
+      "cytoplasm_err": 0.0021,
+      "envelope_err": 0.065
+    },
+    {
+      "slice_id": "S05",
+      "tomogram_id": "T01",
+      "cytoplasm_err": 0.0708,
+      "envelope_err": 0.0993
+    },
+    {
+      "slice_id": "S06",
+      "tomogram_id": "T05",
+      "cytoplasm_err": 0.0392,
+      "envelope_err": 0.046
+    },
+    {
+      "slice_id": "S07",
+      "tomogram_id": "T02",
+      "cytoplasm_err": 0.1132,
+      "envelope_err": 0.0396
+    },
+    {
+      "slice_id": "S10",
+      "tomogram_id": "T03",
+      "cytoplasm_err": 0.1024,
+      "envelope_err": 0.0744
+    }
+  ],
+  "attribution": "Across 110 steps (34.5 min, 6.65M input tokens), airgapped gpt-6.3-astra recovered all 12/12 3D Sim(3)+chirality sub-lamella poses (<0.03 vox, <0.11 deg, empirically proving 100% geometric well-posedness), but failed dual mid-plane Gram-negative inner-membrane/periplasmic-envelope morphometry on 5/12 slices under missing-wedge anisotropy and ribosome crowding, scoring 7/12 (58.33% < 10/12 -> reward = 0)."
+}
