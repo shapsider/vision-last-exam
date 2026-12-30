@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/med-cerebral-mra-routing-001"
+version = "0.1.0"
+description = "Coupled retrograde 3D intracranial arterial tree routing and Y-bifurcation Carina localization across 42 cortical branch pairs in four 3T Brain TOF-MRA Z-stack cine scans amid dural venous sinus and cortical vein distractors (UNC CASILab)"
+keywords = ["vle", "superhuman-vision", "medicine", "neuroradiology", "tof-mra", "cerebrovascular", "3d-routing", "bifurcation-topology", "hyper-capacity", "D02", "med"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D02 Clinical Medicine"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+source_platform = "kitware_midas"
+source_id = "UNC-CASILab-Healthy-3T-MRA-1926-594"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "320x320"
+video_fps = 16
+video_duration_sec = 5.75
+reward_rule = "binary pass/fail {0, 1}: 1 iff all 42 query pair records are schema-valid and at least 34 of 42 pairs simultaneously recover exact Frame-0 feeding arterial stems (stem_a, stem_b) and either bif_xyz = null (when stem_a != stem_b) or 3D Euclidean bifurcation error <= 4.5 mm (when stem_a == stem_b)"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

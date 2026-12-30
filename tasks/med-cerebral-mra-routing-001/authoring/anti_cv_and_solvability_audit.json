@@ -1,0 +1,60 @@
+{
+  "total_query_pairs": 42,
+  "sister_bifurcation_pairs": 23,
+  "separate_stem_pairs": 19,
+  "min_matched_required": 34,
+  "bif_xyz_tol_mm": 4.5,
+  "post_mp4_physical_solvability_proof": {
+    "single_entry_tree_uniqueness": "56/56 probes belong to |B(C)|=1 trees crossing z=0 once (>=2.3mm anchor separation)",
+    "min_3x3x3_lumen_intensity_u8": 52.0,
+    "median_lumen_vs_parenchyma_u8": [
+      247.0,
+      0.0
+    ],
+    "min_sister_post_split_separation_mm": 2.58
+  },
+  "anti_shortcut_and_classical_cv_baselines": {
+    "zero_image_sidecar_nearest_anchor_midpoint": {
+      "matched": 1,
+      "total": 42,
+      "accuracy": 0.0238,
+      "reward": 0
+    },
+    "2d_slice_peak_tracker": {
+      "matched": 0,
+      "total": 42,
+      "accuracy": 0.0,
+      "reward": 0
+    },
+    "3d_26cc_multithreshold_segmentation": {
+      "matched": 0,
+      "total": 42,
+      "accuracy": 0.0,
+      "reward": 0
+    },
+    "naive_3d_intensity_dijkstra": {
+      "matched": 10,
+      "total": 42,
+      "accuracy": 0.2381,
+      "reward": 0
+    },
+    "multiscale_anisotropic_frangi_dijkstra": {
+      "matched": 18,
+      "total": 42,
+      "accuracy": 0.4286,
+      "reward": 0
+    },
+    "tophat_anisotropic_frangi_ridge_dijkstra": {
+      "matched": 18,
+      "total": 42,
+      "accuracy": 0.4286,
+      "reward": 0
+    },
+    "structure_tensor_orientation_dijkstra": {
+      "matched": 10,
+      "total": 42,
+      "accuracy": 0.2381,
+      "reward": 0
+    }
+  }
+}

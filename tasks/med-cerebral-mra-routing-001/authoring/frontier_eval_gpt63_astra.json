@@ -1,0 +1,50 @@
+{
+  "model": "openai/gpt-6.3-astra",
+  "harness": "codex 0.163.0 via Harbor 1.4 (strictly airgapped Docker with network_mode=no-network + egress firewall, 4 vCPUs, 8 GB RAM)",
+  "reasoning_effort": "high",
+  "web_search": "disabled",
+  "airgapped": true,
+  "valid_format": true,
+  "matched_pairs": 18,
+  "both_stems_correct_count": 20,
+  "sister_bif_within_tol_count": 13,
+  "separate_stem_correct_count": 5,
+  "min_matched_required": 34,
+  "total": 42,
+  "continuous_score": 0.428571,
+  "binary_reward": 0,
+  "usage": {
+    "agent_steps": 225,
+    "runtime_sec": 4620,
+    "input_tokens": 26806917,
+    "cached_input_tokens": 19575155,
+    "output_tokens": 89111,
+    "reasoning_output_tokens": 48203
+  },
+  "representative_failures": [
+    {
+      "pair_id": "S1_Q02",
+      "stems_ok": false,
+      "note": "misclassified sister MCA branches as separate stems A71 vs A84 across Sylvian contact"
+    },
+    {
+      "pair_id": "S2_Q03",
+      "stems_ok": false,
+      "bif_err_mm": 32.3956,
+      "note": "short-circuited onto adjacent venous/arterial trunk and missed true Y-bifurcation by 32.4 mm"
+    },
+    {
+      "pair_id": "S2_Q14",
+      "stems_ok": false,
+      "bif_err_mm": 26.0496,
+      "note": "merged at distal cortical X-crossing z=70 instead of proximal Y-bifurcation"
+    },
+    {
+      "pair_id": "S4_Q08",
+      "stems_ok": true,
+      "bif_err_mm": 14.5234,
+      "note": "correct stem A17, but placed LCA at non-communicating overpass 14.5 mm away"
+    }
+  ],
+  "attribution": "Across 225 agent steps (77 min, 26.8M input tokens), airgapped gpt-6.3-astra built custom multi-scale vessel tracers and rendered dozens of axial/coronal/sagittal slice views, producing a 100% schema-valid 42-pair answer.json. It matched only 18/42 pairs (42.86% < 34/42 -> reward = 0): 13/23 sister Y-bifurcations and 5/19 separate-stem crossing pairs, repeatedly confusing 3D arterio-venous and arterio-arterial X-crossings with true anatomical Y-bifurcations."
+}

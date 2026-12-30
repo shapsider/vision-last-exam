@@ -1,0 +1,13 @@
+{
+  "dataset": "UNC CASILab / ITKTubeTK 3T Brain TOF-MRA Database of Healthy Volunteers",
+  "citation": "Bullitt et al., Acad Radiol 12:1232-1240 (2005); Insight Journal Handle 1926/594",
+  "url": "https://data.kitware.com/#collection/591086ee8d777f16d01e0724",
+  "license": "CC-BY-4.0 (https://www.insight-journal.org/browse/publication/314)",
+  "selection_rule": "Deterministic anatomical extraction on 4 subjects (Normal-002/003/006/010; intracranial slices z_raw>=34 strictly above orbits/face for strict_zero_face). Retains single-entry arterial trees (|B(C)|=1 on z=0, >=2.3mm stem separation), distal cortical twigs (z>=32, arc>=44mm, unbroken MP4 lumen >=52/255), clean sister Y-bifurcations (arms >=15mm, post-split separation >=1.8mm), and proximate separate-stem pairs without solver-error filtering.",
+  "subjects": [
+    {"scan_id": "S1", "kitware_subject": "Normal-002", "crop_zyx": [[34, 126], [64, 384], [64, 384]], "mp4_kib": 2305.7, "num_frame0_anchors": 84, "num_arterial_stems": 24, "num_distal_probes": 11, "num_query_pairs": 9, "num_sister_pairs": 5, "num_separate_stem_pairs": 4},
+    {"scan_id": "S2", "kitware_subject": "Normal-003", "crop_zyx": [[34, 126], [64, 384], [64, 384]], "mp4_kib": 2284.8, "num_frame0_anchors": 106, "num_arterial_stems": 24, "num_distal_probes": 20, "num_query_pairs": 14, "num_sister_pairs": 9, "num_separate_stem_pairs": 5},
+    {"scan_id": "S3", "kitware_subject": "Normal-006", "crop_zyx": [[34, 126], [64, 384], [64, 384]], "mp4_kib": 2601.8, "num_frame0_anchors": 87, "num_arterial_stems": 23, "num_distal_probes": 11, "num_query_pairs": 7, "num_sister_pairs": 2, "num_separate_stem_pairs": 5},
+    {"scan_id": "S4", "kitware_subject": "Normal-010", "crop_zyx": [[34, 126], [64, 384], [64, 384]], "mp4_kib": 2617.7, "num_frame0_anchors": 71, "num_arterial_stems": 16, "num_distal_probes": 14, "num_query_pairs": 12, "num_sister_pairs": 7, "num_separate_stem_pairs": 5}
+  ]
+}

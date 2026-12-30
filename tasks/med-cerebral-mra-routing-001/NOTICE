@@ -1,0 +1,31 @@
+Dataset Attribution & License Notice (med-cerebral-mra-routing-001)
+===================================================================
+
+Source Dataset:
+  Designed Database of MR Brain Images of Healthy Volunteers (UNC CASILab / ITKTubeTK)
+  3T Time-of-Flight Magnetic Resonance Angiography (TOF-MRA) & Expert Intracerebral Vascular Trees
+
+Original Authors & Institution:
+  Elizabeth Bullitt, Donglin Zeng, Benedicte Mortamet, Arpita Ghosh, Stephen R. Aylward, Weili Lin,
+  Bonita L. Marks, and Keith Smith (CASILab, Department of Neurosurgery, University of North Carolina at Chapel Hill)
+
+Primary Publications & Official Hosting:
+  - Bullitt E, Zeng D, Gerig G, Aylward S, Joshi S, Smith JK, Lin W, Ewend MG.
+    "Vessel tortuosity and brain tumor malignancy: A blind study." Academic Radiology 12:1232-1240 (2005).
+  - Bullitt E et al. "Designed Database of MR Brain Images of Healthy Volunteers."
+    The Insight Journal, Handle: https://hdl.handle.net/1926/594 (https://www.insight-journal.org/browse/publication/314)
+  - Kitware Data Archive: https://data.kitware.com/#collection/591086ee8d777f16d01e0724
+
+License:
+  Creative Commons Attribution 4.0 International (CC-BY-4.0)
+  Explicit license grant verified at: https://www.insight-journal.org/browse/publication/314
+
+Modifications for Vision's Last Exam (VLE):
+  1. Extracted 4 healthy volunteer 3T TOF-MRA volumes (Normal-002, Normal-003, Normal-006, Normal-010)
+     cropped strictly to superior intracranial cerebral hemispheres (92 contiguous axial slices z_raw >= 34,
+     320x320 center FOV, 0.5134 x 0.5134 x 0.8000 mm) completely excluding facial/orbital anatomy (strict_zero_face).
+  2. Windowed intensities to angiographic dynamic range ([p66, p99.92], gamma = 0.84) and encoded as
+     metadata-stripped silent 16 fps H.264 MP4 Z-stack videos (S1.mp4 - S4.mp4, 5.75 s each).
+  3. Pooled unbiased Frame-0 vascular cross-sections (arterial stems + venous sinus / cortical vein distractors)
+     and derived ground-truth retrograde stem assignments and 3D Y-bifurcation coordinates from the
+     authoritative neurosurgical VascularNetwork.tre 3D centerline reconstructions.
